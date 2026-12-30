@@ -13,3 +13,8 @@
 git clone https://github.com/wenggenghua/gittest.git
 cd gittest
 ```
+
+## 更新记录
+
+- 2026-12-30：创建仓库并完成首次提交
+- 2026-12-30：更新 README，添加更新记录
