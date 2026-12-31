@@ -12,3 +12,9 @@ Thumbs.db
 
 # Environment
 .env
+
+# Superpowers runtime scratch files
+.superpowers/
+
+# Claude Code local settings
+.claude/settings.local.json
